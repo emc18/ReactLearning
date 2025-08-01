@@ -4,11 +4,13 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import HelloWorld from './Components/HelloWorld.jsx';
+import Expresiones from './Components/Expresions.jsx';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <HelloWorld name="Enrique"/>
+    <Expresiones nombre="Enrique" edad={30} />
   </React.StrictMode>
 );
 
